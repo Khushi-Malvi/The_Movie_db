@@ -4,7 +4,7 @@ import "./Footer.css";
 function Footer() {
   return (
     <div className="footer">
-      <h3>NETFLIX</h3>
+      <h3>THE MOVIE DB</h3>
 
       <div className="footer-links">
         <p>Home</p>
@@ -15,7 +15,7 @@ function Footer() {
         <p>Privacy Policy</p>
       </div>
 
-      <p className="copyright">© 2026 Netflix Clone. All Rights Reserved.</p>
+      <p className="copyright">© 2026 The Movie DB. All Rights Reserved.</p>
     </div>
   );
 }

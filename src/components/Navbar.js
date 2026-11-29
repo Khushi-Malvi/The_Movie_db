@@ -4,7 +4,7 @@ import "./Navbar.css";
 function Navbar() {
   return (
     <div className="navbar">
-      <h1 className="logo">NETFLIX</h1>
+      <h1 className="logo">THE MOVIE DB</h1>
 
       <ul className="nav-links">
         <li>Home</li>
